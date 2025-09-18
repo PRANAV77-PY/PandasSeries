@@ -1,9 +1,15 @@
 import pandas as pd
 
-a = [1,7,2]
+mydataset = {
+    'cars':['BMW','Volvo','Ford'],
+    'passing':[3,7,2]
+}
 
-myvar = pd.Series(a)
+myvar = pd.DataFrame(mydataset)
 
 print(myvar)
-print(myvar[0])
 
+#checking version pandas
+import pandas as pd
+
+print(pd.__version__)
